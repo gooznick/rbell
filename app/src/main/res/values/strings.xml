@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RBell</string>
+
+    <!-- Section headers -->
+    <string name="section_schedule">Schedule</string>
+    <string name="section_duration">Alarm Duration</string>
+    <string name="section_status">Status</string>
+
+    <!-- Buttons -->
+    <string name="pick_date">Pick Date</string>
+    <string name="pick_time">Pick Time</string>
+    <string name="set_alarm">Set Alarm</string>
+    <string name="cancel_alarm">Cancel Alarm</string>
+
+    <!-- Duration labels -->
+    <string name="ring_for">Ring for: %d seconds</string>
+    <string name="ring_for_default">Ring for: 10 seconds</string>
+    <string name="duration_min">1 s</string>
+    <string name="duration_max">60 s</string>
+
+    <!-- Alarm status -->
+    <string name="alarm_status_none">No alarm set.</string>
+    <string name="alarm_set_status">Alarm set for %1$s at %2$s\nDuration: %3$d seconds</string>
+    <string name="alarm_scheduled">Alarm scheduled!</string>
+    <string name="alarm_cancelled">Alarm cancelled.</string>
+    <string name="alarm_past_error">Please choose a time in the future.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Alarm</string>
+    <string name="notif_channel_desc">Alarm firing notifications</string>
+    <string name="notif_title">Bell Alarm</string>
+    <string name="notif_text">Alarm ringing — stops in %d seconds</string>
+</resources>
